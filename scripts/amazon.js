@@ -1,4 +1,4 @@
-const products = [{
+/*const products = [{
     image: 'images/products/athletic-cotton-socks-6-pairs.jpg',
     name: 'Black and Gray Athletic Cotton Socks - 6 Pairs',
     rating: {
@@ -24,7 +24,35 @@ const products = [{
         count: 56
     },
     pricePaisa: 799
+},
+{
+   image: 'images/products/black-2-slot-toaster.jpg',
+   name: '2 Slot Toaster - Black',
+   rating: {
+    stars: 5,
+    count: 2197
+   },
+   pricePaisa: 1899
+},
+{
+    image: 'images/products/6-piece-white-dinner-plate-set.jpg',
+    name: '6 Piece White Dinner Plate Set',
+    rating: {
+        stars: 4,
+        count: 37
+    },
+    pricePaisa: 2067
+},
+{
+    image: 'images/products/round-airtight-food-storage-containers.jpg',
+    name: 'Round Airtight Food Storage Containers - 5 Piece',
+    rating: {
+        stars: 4,
+        count: 126
+    },
+    pricePaisa: 2899 
 }];
+*/
 
 let productsHTML = '';
 products.forEach((product, index) =>{
